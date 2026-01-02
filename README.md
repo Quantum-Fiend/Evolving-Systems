@@ -135,6 +135,6 @@ python generate_data.py
 
 ---
 <div align="center">
-  Created with ✨ by <b>Antigravity AI</b>  
+  Created with ✨ by <b> Troff Junkie</b>  
   <i>“Analyzing the pulse of the planet, one data point at a time.”</i>
 </div>
